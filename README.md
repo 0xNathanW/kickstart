@@ -1,6 +1,14 @@
 # Fedora 45 Kickstart
 
-Build an ISO image with the declared Kickstart configuration.
+Builds an ISO image with the declared Kickstart configuration.
+
+This includes my personal programs and configurations I like on a new machine.
+
+- Niri + Noctalia
+- Essential programs
+- CLI tools
+- Setups for Rust, Go + Python
+- Manoveur dotfiles into place and stow
 
 Requires `mkkiso` to build the ISO image:
 
