@@ -18,6 +18,8 @@ sudo dnf install lorax-mkksiso
 
 Use the **Fedora 45 Everything netinstall ISO** as a base.
 
+Note: this is currently limited to x86_64 for both the host and the target.
+
 ## Usage
 
 Some post-scripts are run as user, so you will want to replace `nathan` with whatever your user is:
