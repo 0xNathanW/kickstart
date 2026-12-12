@@ -4,13 +4,13 @@ Builds an ISO image with the declared Kickstart configuration.
 
 This includes my personal programs and configurations I like on a new machine.
 
-- Niri + Noctalia
+- Umbriel + Noctalia
 - Essential programs
 - CLI tools
 - Setups for Rust, Go + Python
 - Manoveur dotfiles into place and stow
 
-Requires `mkkiso` to build the ISO image:
+Requires `mkksiso` to build the ISO image:
 
 ```bash
 sudo dnf install lorax-mkksiso
